@@ -1,6 +1,6 @@
 # Kronos Fusion Energy — /aegis
 
-> 308 pages. Design-and-simulation stage; open, no economics.
+> 308 pages. Pre-construction (construction begins Q2 2027); open, no economics.
 
 - [Acoustic & Emissions Signature](https://kronosfusionenergy.com/aegis/acoustic-emissions-signature.html): With no combustion and no large primary turbine, the burner avoids the acoustic roar and exhaust emissions of convention
 - [Ambipolar Potential](https://kronosfusionenergy.com/aegis/ambipolar-potential-well.html): The plug plasma builds an electrostatic potential peak that reflects central-cell ions along the axis — the mechanism th
@@ -67,7 +67,7 @@
 - [DEC Efficiency Versus the Thermal Cycle](https://kronosfusionenergy.com/aegis/dec-efficiency.html): Direct conversion of charged particles can exceed a steam cycle's efficiency, but real losses and the neutron fraction k
 - [DEC Grid Electrodes](https://kronosfusionenergy.com/aegis/dec-grid-electrodes.html): High-voltage grids and electrodes form the decelerating field and collect ion charge; they must hold voltage and shed ne
 - [Defense-in-Depth Power Architecture](https://kronosfusionenergy.com/aegis/defense-in-depth-power-architecture.html): Layered sources - utility, Aegis N+1, storage, and load management - ensure no single failure reaches the mission.
-- [We Are at the Design-and-Simulation Stage](https://kronosfusionenergy.com/aegis/design-and-simulation-stage-now.html): No burner hardware exists yet; Aegis is a closed set of physics and engineering models, and we label every number as mod
+- [We Are Pre-Construction](https://kronosfusionenergy.com/aegis/design-and-simulation-stage-now.html): No burner hardware exists yet; Aegis is a closed set of physics and engineering models, and we label every number as mod
 - [Design-Point Freeze and Change Control](https://kronosfusionenergy.com/aegis/design-point-freeze-change-control.html): The Aegis numbers are a frozen design point under change control, so quoted figures stay consistent across the whole mic
 - [Design & Simulation Status](https://kronosfusionenergy.com/aegis/design-simulation-status.html): The burner is a design-and-simulation study, not a built machine; a test burner is targeted ~2032 and a commercial-class
 - [Deuterium from Heavy Water](https://kronosfusionenergy.com/aegis/deuterium-extraction-heavy-water.html): Deuterium is recovered by concentrating water into heavy water and electrolyzing it — mature processes that require no n
@@ -238,7 +238,7 @@
 - [Readiness & First Burn](https://kronosfusionenergy.com/aegis/readiness-and-first-burn.html): Aegis is at design stage now; the first test burner around 2032 is where the deployment and operations plan is first pro
 - [A Short Readiness Glossary](https://kronosfusionenergy.com/aegis/readiness-glossary.html): Plain definitions of the readiness terms used across this section, so the honest claims are unambiguous.
 - [The Readiness Scorecard](https://kronosfusionenergy.com/aegis/readiness-scorecard.html): A single graded view of every subsystem and gate, on the same ruler, so nothing is hidden and nothing is overstated.
-- [Readiness Timeline for Installations](https://kronosfusionenergy.com/aegis/readiness-timeline-for-installations.html): Aegis is at the design and simulation stage; the test burner around 2032 and commercial units around 2036 pace any real 
+- [Readiness Timeline for Installations](https://kronosfusionenergy.com/aegis/readiness-timeline-for-installations.html): Aegis is at the pre-construction stage; the test burner around 2032 and commercial units around 2036 pace any real 
 - [Readiness and Timeline at a Glance](https://kronosfusionenergy.com/aegis/readiness-timeline-overview.html): The burner (Aegis) is a design-and-simulation study today; a test burner is targeted around 2032 and a commercial unit a
 - [REBCO Magnets](https://kronosfusionenergy.com/aegis/rebco-superconductor-magnets.html): High-temperature REBCO superconductor is the enabling conductor for the very high burner fields, though the plug still e
 - [Redundant Cooling & Heat Rejection](https://kronosfusionenergy.com/aegis/redundant-cooling-and-heat-rejection.html): Cooling is a critical auxiliary; losing it stops the plant, so heat rejection is made redundant and independent per unit

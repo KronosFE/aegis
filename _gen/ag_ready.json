@@ -60,7 +60,7 @@
  },
  {
   "slug": "design-and-simulation-stage-now",
-  "title": "We Are at the Design-and-Simulation Stage",
+  "title": "We Are Pre-Construction",
   "cat": "readiness-timeline",
   "lede": "No burner hardware exists yet; Aegis is a closed set of physics and engineering models, and we label every number as modelled rather than measured.",
   "body": [
@@ -862,7 +862,7 @@
    ],
    [
     "p",
-    "Every date on this map is a target contingent on the milestone before it, not a commitment on a calendar. The breeder anchors the sequence because it makes the fuel; if its first tritium slips, every burner date slips with it. Reading the map this way — as a chain of decision gates — is the only reading consistent with the design-and-simulation stage we are honestly in."
+    "Every date on this map is a target contingent on the milestone before it, not a commitment on a calendar. The breeder anchors the sequence because it makes the fuel; if its first tritium slips, every burner date slips with it. Reading the map this way — as a chain of decision gates — is the only reading consistent with the pre-construction stage we are honestly in."
    ],
    [
     "p",
@@ -3108,7 +3108,7 @@
    ],
    [
     "p",
-    "Schedule-driven programs ship unproven hardware. Gate-driven programs ship when the evidence supports it. Presenting the dates as contingent — rather than promised — is consistent with the design-and-simulation stage we are honestly in today."
+    "Schedule-driven programs ship unproven hardware. Gate-driven programs ship when the evidence supports it. Presenting the dates as contingent — rather than promised — is consistent with the pre-construction stage we are honestly in today."
    ],
    [
     "p",
@@ -3212,7 +3212,7 @@
    [
     "ul",
     [
-     "Design-and-simulation stage — the machine exists only in models; every number is computed, not measured",
+     "Pre-construction — the machine exists only in models; every number is computed, not measured",
      "FOAK / NOAK / BOAK — first-, nth-, and best-of-a-kind units in a staged build",
      "TRL — technology readiness level, 1 (principles) to 9 (proven in operation)",
      "Gate — a quantified physics or engineering distance between the current design and a fielded machine",
